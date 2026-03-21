@@ -1,0 +1,45 @@
+body {
+  background-color: #0d1117;
+  color: #c9d1d9;
+  font-family: 'Fira Code', monospace;
+}
+
+.navbar {
+  border-bottom: 1px solid #00ffcc;
+}
+
+.hero {
+  padding: 80px 20px;
+}
+
+.section {
+  margin-top: 50px;
+}
+
+.neon-text {
+  color: #00ffcc;
+  text-shadow: 0 0 5px #00ffcc;
+}
+
+.project-card {
+  background: #161b22;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #00ffcc;
+}
+
+.btn-neon {
+  border: 1px solid #00ffcc;
+  color: #00ffcc;
+  margin: 5px;
+}
+
+.btn-neon:hover {
+  background: #00ffcc;
+  color: black;
+}
+
+footer {
+  margin-top: 40px;
+  border-top: 1px solid #00ffcc;
+}
